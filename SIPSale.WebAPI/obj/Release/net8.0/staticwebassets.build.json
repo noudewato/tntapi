@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "6aKqTWzdOkZl3jnj9foiWlVebdfm6Ti5djhB46dSXHA=",
+  "Source": "SIPSale.WebAPI",
+  "BasePath": "_content/SIPSale.WebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

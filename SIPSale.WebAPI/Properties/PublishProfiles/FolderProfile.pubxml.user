@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.WebAPI\bin\Release\net8.0\publish\</_PublishTargetUrl>
+    <History>True|2024-06-19T10:44:31.2954849Z;True|2024-06-14T17:31:18.1956317+00:00;True|2024-06-14T16:34:25.1349679+00:00;True|2024-06-13T13:14:19.4362063+00:00;True|2024-06-12T18:54:21.8567596+00:00;True|2024-06-11T18:09:58.3064984+00:00;True|2024-06-11T11:22:30.1025475+00:00;True|2024-06-07T14:30:44.5522603+00:00;True|2024-06-07T11:35:37.9159620+00:00;True|2024-06-06T14:32:55.4924503+00:00;True|2024-06-06T08:57:22.5205529+00:00;True|2024-05-31T18:17:12.9114902+00:00;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>

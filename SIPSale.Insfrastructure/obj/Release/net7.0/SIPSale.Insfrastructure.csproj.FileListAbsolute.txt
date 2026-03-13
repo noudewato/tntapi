@@ -1,0 +1,17 @@
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/bin/Release/net7.0/SIPSale.Insfrastructure.deps.json
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/bin/Release/net7.0/SIPSale.Insfrastructure.runtimeconfig.json
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/bin/Release/net7.0/SIPSale.Insfrastructure.dll
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/bin/Release/net7.0/SIPSale.Insfrastructure.pdb
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/bin/Release/net7.0/SIPSale.Domain.dll
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/bin/Release/net7.0/SIPSale.Domain.pdb
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/obj/Release/net7.0/SIPSale.Insfrastructure.csproj.AssemblyReference.cache
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/obj/Release/net7.0/SIPSale.Insfrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/obj/Release/net7.0/SIPSale.Insfrastructure.AssemblyInfoInputs.cache
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/obj/Release/net7.0/SIPSale.Insfrastructure.AssemblyInfo.cs
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/obj/Release/net7.0/SIPSale.Insfrastructure.csproj.CoreCompileInputs.cache
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/obj/Release/net7.0/SIPSale..805DCC5F.Up2Date
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/obj/Release/net7.0/SIPSale.Insfrastructure.dll
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/obj/Release/net7.0/refint/SIPSale.Insfrastructure.dll
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/obj/Release/net7.0/SIPSale.Insfrastructure.pdb
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/obj/Release/net7.0/SIPSale.Insfrastructure.genruntimeconfig.cache
+/Users/philip/RiderProjects/SIPSale/SIPSale.Insfrastructure/obj/Release/net7.0/ref/SIPSale.Insfrastructure.dll

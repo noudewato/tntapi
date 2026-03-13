@@ -1,0 +1,106 @@
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/bin/Release/net8.0/SIPSale.Domain.deps.json
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/bin/Release/net8.0/SIPSale.Domain.runtimeconfig.json
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/bin/Release/net8.0/SIPSale.Domain.dll
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/bin/Release/net8.0/SIPSale.Domain.pdb
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Release/net8.0/SIPSale.Domain.csproj.AssemblyReference.cache
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Release/net8.0/SIPSale.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Release/net8.0/SIPSale.Domain.AssemblyInfoInputs.cache
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Release/net8.0/SIPSale.Domain.AssemblyInfo.cs
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Release/net8.0/SIPSale.Domain.csproj.CoreCompileInputs.cache
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Release/net8.0/SIPSale.Domain.dll
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Release/net8.0/refint/SIPSale.Domain.dll
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Release/net8.0/SIPSale.Domain.pdb
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Release/net8.0/SIPSale.Domain.genruntimeconfig.cache
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Release/net8.0/ref/SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.deps.json
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.runtimeconfig.json
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.pdb
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.AssemblyInfo.cs
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.sourcelink.json
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Domain\obj\Release\net8.0\refint\SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.pdb
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.genruntimeconfig.cache
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Domain\obj\Release\net8.0\ref\SIPSale.Domain.dll
+<<<<<<< HEAD
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.deps.json
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.runtimeconfig.json
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.pdb
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.AssemblyInfo.cs
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.sourcelink.json
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Domain\obj\Release\net8.0\refint\SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.pdb
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.genruntimeconfig.cache
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Domain\obj\Release\net8.0\ref\SIPSale.Domain.dll
+=======
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.deps.json
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.runtimeconfig.json
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.pdb
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.AssemblyInfo.cs
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.sourcelink.json
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\refint\SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.pdb
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.genruntimeconfig.cache
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\ref\SIPSale.Domain.dll
+>>>>>>> ac8f116796be14c9392ec05093910c2331017346
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.deps.json
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.runtimeconfig.json
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.pdb
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.AssemblyInfo.cs
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.sourcelink.json
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\refint\SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.pdb
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.genruntimeconfig.cache
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\ref\SIPSale.Domain.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.deps.json
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.runtimeconfig.json
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.csproj.AssemblyReference.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.AssemblyInfoInputs.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.AssemblyInfo.cs
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.sourcelink.json
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\refint\SIPSale.Domain.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.genruntimeconfig.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\ref\SIPSale.Domain.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.deps.json
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.runtimeconfig.json
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Domain\bin\Release\net8.0\SIPSale.Domain.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.csproj.AssemblyReference.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.AssemblyInfoInputs.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.AssemblyInfo.cs
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Domain\obj\Release\net8.0\refint\SIPSale.Domain.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Domain\obj\Release\net8.0\SIPSale.Domain.genruntimeconfig.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Domain\obj\Release\net8.0\ref\SIPSale.Domain.dll

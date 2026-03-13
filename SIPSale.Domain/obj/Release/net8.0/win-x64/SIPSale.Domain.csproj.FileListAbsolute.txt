@@ -1,0 +1,15 @@
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\bin\Release\net8.0\win-x64\SIPSale.Domain.deps.json
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\bin\Release\net8.0\win-x64\SIPSale.Domain.runtimeconfig.json
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\bin\Release\net8.0\win-x64\SIPSale.Domain.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\bin\Release\net8.0\win-x64\SIPSale.Domain.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\win-x64\SIPSale.Domain.csproj.AssemblyReference.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\win-x64\SIPSale.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\win-x64\SIPSale.Domain.AssemblyInfoInputs.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\win-x64\SIPSale.Domain.AssemblyInfo.cs
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\win-x64\SIPSale.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\win-x64\SIPSale.Domain.sourcelink.json
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\win-x64\SIPSale.Domain.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\win-x64\refint\SIPSale.Domain.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\win-x64\SIPSale.Domain.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\win-x64\SIPSale.Domain.genruntimeconfig.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Domain\obj\Release\net8.0\win-x64\ref\SIPSale.Domain.dll

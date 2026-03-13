@@ -1,0 +1,14 @@
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/bin/Debug/net7.0/SIPSale.Domain.deps.json
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/bin/Debug/net7.0/SIPSale.Domain.runtimeconfig.json
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/bin/Debug/net7.0/SIPSale.Domain.dll
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/bin/Debug/net7.0/SIPSale.Domain.pdb
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Debug/net7.0/SIPSale.Domain.csproj.AssemblyReference.cache
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Debug/net7.0/SIPSale.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Debug/net7.0/SIPSale.Domain.AssemblyInfoInputs.cache
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Debug/net7.0/SIPSale.Domain.AssemblyInfo.cs
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Debug/net7.0/SIPSale.Domain.csproj.CoreCompileInputs.cache
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Debug/net7.0/SIPSale.Domain.dll
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Debug/net7.0/refint/SIPSale.Domain.dll
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Debug/net7.0/SIPSale.Domain.pdb
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Debug/net7.0/SIPSale.Domain.genruntimeconfig.cache
+/Users/philip/RiderProjects/SIPSale/SIPSale.Domain/obj/Debug/net7.0/ref/SIPSale.Domain.dll

@@ -1,0 +1,181 @@
+/Users/philip/RiderProjects/SIPSale/SIPSale.Application/bin/Debug/net8.0/SIPSale.Application.deps.json
+/Users/philip/RiderProjects/SIPSale/SIPSale.Application/bin/Debug/net8.0/SIPSale.Application.dll
+/Users/philip/RiderProjects/SIPSale/SIPSale.Application/bin/Debug/net8.0/SIPSale.Application.pdb
+/Users/philip/RiderProjects/SIPSale/SIPSale.Application/bin/Debug/net8.0/SIPSale.Domain.dll
+/Users/philip/RiderProjects/SIPSale/SIPSale.Application/bin/Debug/net8.0/SIPSale.Domain.pdb
+/Users/philip/RiderProjects/SIPSale/SIPSale.Application/obj/Debug/net8.0/SIPSale.Application.csproj.AssemblyReference.cache
+/Users/philip/RiderProjects/SIPSale/SIPSale.Application/obj/Debug/net8.0/SIPSale.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/philip/RiderProjects/SIPSale/SIPSale.Application/obj/Debug/net8.0/SIPSale.Application.AssemblyInfoInputs.cache
+/Users/philip/RiderProjects/SIPSale/SIPSale.Application/obj/Debug/net8.0/SIPSale.Application.AssemblyInfo.cs
+/Users/philip/RiderProjects/SIPSale/SIPSale.Application/obj/Debug/net8.0/SIPSale.Application.csproj.CoreCompileInputs.cache
+/Users/philip/RiderProjects/SIPSale/SIPSale.Application/obj/Debug/net8.0/SIPSale..9F70A952.Up2Date
+/Users/philip/RiderProjects/SIPSale/SIPSale.Application/obj/Debug/net8.0/SIPSale.Application.dll
+/Users/philip/RiderProjects/SIPSale/SIPSale.Application/obj/Debug/net8.0/refint/SIPSale.Application.dll
+/Users/philip/RiderProjects/SIPSale/SIPSale.Application/obj/Debug/net8.0/SIPSale.Application.pdb
+/Users/philip/RiderProjects/SIPSale/SIPSale.Application/obj/Debug/net8.0/ref/SIPSale.Application.dll
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.deps.json
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.dll
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.pdb
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Application\bin\Debug\net8.0\SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Application\bin\Debug\net8.0\SIPSale.Domain.pdb
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.AssemblyInfo.cs
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale..9F70A952.Up2Date
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.dll
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Application\obj\Debug\net8.0\refint\SIPSale.Application.dll
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.pdb
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Application\obj\Debug\net8.0\ref\SIPSale.Application.dll
+C:\Users\user\Desktop\SIPConsult\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.sourcelink.json
+<<<<<<< HEAD
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.deps.json
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.dll
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.pdb
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Domain.pdb
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.AssemblyInfo.cs
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.sourcelink.json
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale..9F70A952.Up2Date
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.dll
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\refint\SIPSale.Application.dll
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.pdb
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\ref\SIPSale.Application.dll
+=======
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.deps.json
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.dll
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.pdb
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Application\bin\Debug\net8.0\SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Application\bin\Debug\net8.0\SIPSale.Domain.pdb
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.AssemblyInfo.cs
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.sourcelink.json
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale..9F70A952.Up2Date
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.dll
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Application\obj\Debug\net8.0\refint\SIPSale.Application.dll
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.pdb
+C:\Users\user\Desktop\SIPConsult\All API's\SIPSale\SIPSale.Application\obj\Debug\net8.0\ref\SIPSale.Application.dll
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.deps.json
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.dll
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.pdb
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Domain.dll
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Domain.pdb
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.AssemblyInfo.cs
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.sourcelink.json
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale..9F70A952.Up2Date
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.dll
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\refint\SIPSale.Application.dll
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.pdb
+C:\Users\user\Desktop\SIPConsult\API'S\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\ref\SIPSale.Application.dll
+>>>>>>> 54c9cc8e5df1296b29a3ae23f533505043b4dac6
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.deps.json
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Domain.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Domain.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.csproj.AssemblyReference.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.AssemblyInfoInputs.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.AssemblyInfo.cs
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.csproj.CoreCompileInputs.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.sourcelink.json
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale..9F70A952.Up2Date
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\refint\SIPSale.Application.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\SIPSaleWebAPI\SIPSale.Application\obj\Debug\net8.0\ref\SIPSale.Application.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\KitchenScreenAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.deps.json
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\KitchenScreenAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\KitchenScreenAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\KitchenScreenAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Domain.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\KitchenScreenAPI\SIPSale.Application\bin\Debug\net8.0\SIPSale.Domain.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\KitchenScreenAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.csproj.AssemblyReference.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\KitchenScreenAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\KitchenScreenAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.AssemblyInfoInputs.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\KitchenScreenAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.AssemblyInfo.cs
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\KitchenScreenAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.csproj.CoreCompileInputs.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\KitchenScreenAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale..9F70A952.Up2Date
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\KitchenScreenAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\KitchenScreenAPI\SIPSale.Application\obj\Debug\net8.0\refint\SIPSale.Application.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\KitchenScreenAPI\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\sipconsult\KitchenScreenAPI\SIPSale.Application\obj\Debug\net8.0\ref\SIPSale.Application.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.deps.json
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\SIPSale.Domain.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\SIPSale.Domain.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.csproj.AssemblyReference.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.AssemblyInfoInputs.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.AssemblyInfo.cs
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.csproj.CoreCompileInputs.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\obj\Debug\net8.0\SIPSale..9F70A952.Up2Date
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\obj\Debug\net8.0\refint\SIPSale.Application.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\obj\Debug\net8.0\ref\SIPSale.Application.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-Black.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-BlackItalic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-Bold.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-BoldItalic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-ExtraBold.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-ExtraBoldItalic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-ExtraLight.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-ExtraLightItalic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-Italic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-Light.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-LightItalic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-Medium.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-MediumItalic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-Regular.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-SemiBold.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-SemiBoldItalic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-Thin.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-ThinItalic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\_p_i\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\OFL.txt
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-Black.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-BlackItalic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-Bold.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-BoldItalic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-ExtraBold.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-ExtraBoldItalic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-ExtraLight.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-ExtraLightItalic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-Italic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-Light.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-LightItalic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-Medium.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-MediumItalic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-Regular.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-SemiBold.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-SemiBoldItalic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-Thin.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\Lato-ThinItalic.ttf
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\LatoFont\OFL.txt
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.deps.json
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\SIPSale.Application.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\SIPSale.Domain.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\bin\Debug\net8.0\SIPSale.Domain.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.csproj.AssemblyReference.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.AssemblyInfoInputs.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.AssemblyInfo.cs
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.csproj.CoreCompileInputs.cache
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\obj\Debug\net8.0\SIPSale..9F70A952.Up2Date
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\obj\Debug\net8.0\refint\SIPSale.Application.dll
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\obj\Debug\net8.0\SIPSale.Application.pdb
+C:\Users\ALINCO TECH -28\Documents\Projects\Personal\All Projects\API's\tntapi\SIPSale.Application\obj\Debug\net8.0\ref\SIPSale.Application.dll
